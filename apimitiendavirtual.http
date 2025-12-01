@@ -1,0 +1,6 @@
+@apimitiendavirtual_HostAddress = http://localhost:5081
+
+GET {{apimitiendavirtual_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
